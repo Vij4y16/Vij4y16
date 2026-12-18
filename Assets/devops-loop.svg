@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300">
+  <defs>
+    <linearGradient id="dev" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2496ED"/>
+      <stop offset="1" stop-color="#326CE5"/>
+    </linearGradient>
+    <linearGradient id="ops" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00C9A7"/>
+      <stop offset="1" stop-color="#7B42BC"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .lbl{font:600 13px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#c9d1d9;text-anchor:middle;letter-spacing:1.5px;opacity:.45;animation:pulse 8s infinite}
+    .big{font:800 34px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;text-anchor:middle;letter-spacing:5px}
+    .tag{font:500 12px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#8b949e;text-anchor:middle;letter-spacing:2px}
+    .flow{animation:flow 6s linear infinite}
+    .d1{animation-delay:0s}.d2{animation-delay:1s}.d3{animation-delay:2s}.d4{animation-delay:3s}
+    .d5{animation-delay:4s}.d6{animation-delay:5s}.d7{animation-delay:6s}.d8{animation-delay:7s}
+    @keyframes flow{to{stroke-dashoffset:-100}}
+    @keyframes pulse{0%,16%,100%{opacity:.45}4%,12%{opacity:1;fill:#ffffff}}
+  </style>
+
+  <rect width="800" height="300" rx="16" fill="#0d1117"/>
+
+  <!-- Dev loop -->
+  <path d="M400,150 C340,60 180,60 180,150 C180,240 340,240 400,150"
+        fill="none" stroke="url(#dev)" stroke-width="16" stroke-linecap="round"/>
+  <!-- Ops loop -->
+  <path d="M400,150 C460,60 620,60 620,150 C620,240 460,240 400,150"
+        fill="none" stroke="url(#ops)" stroke-width="16" stroke-linecap="round"/>
+
+  <!-- Moving data packets -->
+  <path class="flow" pathLength="100" filter="url(#glow)"
+        d="M400,150 C340,60 180,60 180,150 C180,240 340,240 400,150 C460,60 620,60 620,150 C620,240 460,240 400,150"
+        fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"
+        stroke-dasharray="0.6 32.73"/>
+
+  <!-- Center labels -->
+  <text x="285" y="162" class="big" fill="url(#dev)">DEV</text>
+  <text x="515" y="162" class="big" fill="url(#ops)">OPS</text>
+
+  <!-- Stages -->
+  <text x="330" y="60"  class="lbl d1">PLAN</text>
+  <text x="205" y="60"  class="lbl d2">CODE</text>
+  <text x="205" y="254" class="lbl d3">BUILD</text>
+  <text x="330" y="254" class="lbl d4">TEST</text>
+  <text x="470" y="60"  class="lbl d5">RELEASE</text>
+  <text x="595" y="60"  class="lbl d6">DEPLOY</text>
+  <text x="595" y="254" class="lbl d7">OPERATE</text>
+  <text x="470" y="254" class="lbl d8">MONITOR</text>
+
+  <text x="400" y="286" class="tag">CONTINUOUS INTEGRATION • CONTINUOUS DELIVERY • CONTINUOUS MONITORING</text>
+</svg>
