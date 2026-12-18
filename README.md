@@ -13,14 +13,9 @@
 
 ## 🚀 About Me
 
-I'm a **DevOps Engineer** who likes automating workflows, tuning infrastructure and building reliable CI/CD pipelines.
-I enjoy designing **scalable, secure and efficient systems** that connect development and operations.
-
-- 🔭 Currently working on **[your current project]**
-- 🌱 Currently learning **[e.g., Kubernetes Operators, Platform Engineering, GitOps with ArgoCD]**
-- 🤝 Open to collaborating on **open-source DevOps tooling and automation projects**
-- 💬 Ask me about **Docker, Kubernetes, Terraform, AWS and CI/CD**
-- ⚡ Fun fact: **[add something about yourself]**
+I'm a **DevOps Engineer** passionate about automating workflows, optimizing infrastructure, and enabling smooth CI/CD processes.
+Driven by a love for **scalable, secure, and efficient systems**, I thrive on solving complex challenges that bridge development and operations.
+I'm always eager to explore new technologies and contribute to the DevOps community.
 
 ---
 
@@ -46,9 +41,9 @@ I enjoy designing **scalable, secure and efficient systems** that connect develo
 
 [![Monitoring](https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch)](https://skillicons.dev)
 
-**🐧 OS, Scripting & Web Servers**
+**🐧 Operating System**
 
-[![OS](https://skillicons.dev/icons?i=linux,ubuntu,bash,python,nginx)](https://skillicons.dev)
+[![OS](https://skillicons.dev/icons?i=linux)](https://skillicons.dev)
 
 ---
 
@@ -56,12 +51,11 @@ I enjoy designing **scalable, secure and efficient systems** that connect develo
 
 | Area | Description |
 |------|-------------|
-| 🔧 **Infrastructure as Code** | Provisioning and managing infrastructure with Terraform and Ansible |
-| 🚀 **CI/CD** | Building automated pipelines with Jenkins, GitHub Actions and GitLab CI |
+| 🔧 **Infrastructure as Code** | Automating infrastructure using Terraform and Ansible |
+| 🚀 **CI/CD** | Crafting pipelines with Jenkins, GitHub Actions and GitLab CI |
 | 🌩️ **Cloud Computing** | Deploying and managing scalable infrastructure on AWS, Azure and GCP |
-| 📦 **Containerization** | Building, shipping and orchestrating apps with Docker and Kubernetes |
-| 📊 **Observability** | Keeping systems reliable with Prometheus, Grafana and the ELK stack |
-| 🔐 **DevSecOps** | Building security scanning and best practices into pipelines |
+| 📦 **Containerization** | Building, deploying and managing applications with Docker and Kubernetes |
+| 📊 **Observability** | Ensuring system reliability with Prometheus, Grafana and the ELK stack |
 
 ---
 
@@ -81,14 +75,11 @@ I enjoy designing **scalable, secure and efficient systems** that connect develo
 ## 📫 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN" target="_blank">
+  <a href="https://www.linkedin.com/in/vijayakumar-m-/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:your.email@example.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://medium.com/@YOUR-HANDLE" target="_blank">
-    <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
+  <a href="mailto:vijayakumar.devops.engineer@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
