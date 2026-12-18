@@ -2,7 +2,7 @@
 <h3 align="center">DevOps Engineer | Cloud & Automation Enthusiast | CI/CD Builder</h3>
 
 <p align="center">
-  <img src="./Assets/devops-loop.svg" alt="DevOps Lifecycle" width="700" />width="600" />
+  <img src="./Assets/devops-loop.svg" alt="DevOps Lifecycle" width="700" />
 </p>
 
 <p align="center">
